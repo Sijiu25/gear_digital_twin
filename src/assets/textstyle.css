@@ -1,0 +1,109 @@
+/* 修改后的轴系标签样式（仅重命名） */
+.shaftText-3d {
+  width: 120px;
+  height: 48px;
+  display: block;
+  box-sizing: border-box;
+  position: relative;
+  cursor: pointer;
+  color: #ffa500;
+  font-size: 24px;
+}
+
+.shaftText-3d .text {
+  margin-top: -30px;
+  animation: animText 1s ease-in-out infinite alternate;
+  text-align: center;
+}
+
+.shaftText-3d::after {
+  content: '';
+  width: 48px;
+  height: 48px;
+  left: 36px;
+  bottom: 0;
+  position: absolute;
+  border-radius: 50% 50% 0;
+  border: 15px solid #ffa500;
+  transform: rotate(45deg) translate(0, 0);
+  box-sizing: border-box;
+  animation: animMarker 1s ease-in-out infinite alternate;
+}
+
+.shaftText-3d::before {
+  content: '';
+  box-sizing: border-box;
+  position: absolute;
+  left: 36px;
+  right: 0;
+  margin: auto;
+  top: 150%;
+  width: 24px;
+  height: 4px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.2);
+  animation: animShadow 1s ease-in-out infinite alternate;
+}
+
+/* 设备标签样式（重命名建议） */
+.axisComponent-3d { /* 原 room-3d */
+  width: 90px;
+  height: 100px;
+  display: block;
+  box-sizing: border-box;
+  position: relative;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.axisComponent-3d .text {
+  color: #fff;
+  animation: animText 1s ease-in-out infinite alternate;
+}
+
+/* 设备图标样式（保留原始功能） */
+.axisComponent-3d .monitor-bg { /* 原 camera-bg */
+  background: url('./../assets/image/camera.png') no-repeat;
+  background-size: 100% 100%;
+  width: 48px;
+  height: 48px;
+  animation: animText 1s ease-in-out infinite alternate;
+}
+
+.axisComponent-3d .meter-bg { /* 原 electricity-bg */
+  background: url('./../assets/image/电表.png') no-repeat;
+  background-size: 100% 100%;
+  width: 48px;
+  height: 48px;
+  animation: animText 1s ease-in-out infinite alternate;
+}
+
+.axisComponent-3d .sensor-bg { /* 原 water-bg */
+  background: url('./../assets/image/水表.png') no-repeat;
+  background-size: 100% 100%;
+  width: 48px;
+  height: 48px;
+  animation: animText 1s ease-in-out infinite alternate;
+}
+
+/* 动画部分保持不变 */
+@keyframes animMarker {
+  0% { transform: rotate(45deg) translate(5px, 5px); }
+  100% { transform: rotate(45deg) translate(-5px, -5px); }
+}
+
+@keyframes animText {
+  0% { transform: translateY(5px); }
+  100% { transform: translateY(-5px); }
+}
+
+@keyframes animShadow {
+  0% { transform: scale(0.5); }
+  100% { transform: scale(1); }
+}
