@@ -9,8 +9,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "echarts": "^6.0.0",
     "three": "^0.178.0",
-    "vue": "^3.5.17"
+    "vue": "^3.5.17",
+    "vue-echarts": "^8.0.1"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.0",
